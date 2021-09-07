@@ -1,1 +1,1 @@
-https://github.com/Codaone/DEXBot/wiki/Setup-Guide-for-Ubuntu-Linux
+https://github.com/graphene-blockchain/DEXBot/wiki/Setup-Guide-for-Ubuntu-Linux

@@ -6,7 +6,7 @@
 
 # **12.2** How to Debug DEXBot
 
-**12.2.1** When you have an error during DEXBot execution it's often desirable to provide a debug log in the bugreport. Help is available on the DEXBot telegram channel t.me/DEXBotbts. But preferably please submit a bug-report to the [DEXBot GitHub](https://github.com/Codaone/DEXBot/issues/new/choose).
+**12.2.1** When you have an error during DEXBot execution it's often desirable to provide a debug log in the bugreport. Help is available on the DEXBot telegram channel t.me/DEXBotbts. But preferably please submit a bug-report to the [DEXBot GitHub](https://github.com/graphene-blockchain/DEXBot/issues/new/choose).
 To provide a base-level debug you need to run dexbot in cli mode using the following command:
 
 **12.2.1.1** `dexbot-cli -v4 run`

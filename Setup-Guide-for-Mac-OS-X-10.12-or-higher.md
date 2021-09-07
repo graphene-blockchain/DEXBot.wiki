@@ -69,7 +69,7 @@ export PATH="/usr/local/opt/openssl/bin:$PATH"
 $ cd DEXBot-0.7.9
 $ make check 
 $ pip install --upgrade pip (if needed) 
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 $ dexbot-gui or dexbot-cli
@@ -117,7 +117,7 @@ error: bad install directory or PYTHONPATH then you need to copy and paste into 
 ```
 $ make check 
 $ pip install --upgrade pip (if needed) 
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```

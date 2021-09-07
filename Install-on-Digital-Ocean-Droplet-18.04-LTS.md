@@ -38,7 +38,7 @@ $ uptick info
 $ python3 -m venv env
 $ source env/bin/activate
 $ export PYTHONPATH=/home/<<YOUR_USERNAME>>/.local/lib/python3.6/site-packages/
-$ wget https://github.com/Codaone/DEXBot/archive/0.9.5.tar.gz
+$ wget https://github.com/graphene-blockchain/DEXBot/archive/0.9.5.tar.gz
 $ tar xvfz 0.9.5.tar.gz
 ```
 

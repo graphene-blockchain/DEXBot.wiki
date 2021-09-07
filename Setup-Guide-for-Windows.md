@@ -1,8 +1,8 @@
 # 20.0 Setup Guide for Windows
 
-**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/Codaone/DEXBot/releases/tag/0.24.2
+**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/graphene-blockchain/DEXBot/releases/tag/0.24.2
 
-**20.2** Alternatively; you can either download a [package](https://github.com/Codaone/DEXBot/releases) or install from the command-line. 
+**20.2** Alternatively; you can either download a [package](https://github.com/graphene-blockchain/DEXBot/releases) or install from the command-line. 
 **20.2.1** If you want updates more often and quickly, take the command-line route. If you just want it as easily as possible download the package, which is recommended for the Windows users.
 
 **20.3** Supported Windows versions: 7, 8.1 and 10
@@ -32,7 +32,7 @@
 
 **20.7.6.1** Copy and paste the following commands one line at a time into the terminal and press Enter. 
 ```
-git clone https://github.com/Codaone/DEXBot.git dexbot
+git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 cd dexbot
 ```
 **20.7.6.2** Create virtualenv. (Try this if the 3rd step fails)
@@ -80,4 +80,4 @@ make install-user
 
 ## 20.10 Troubleshooting
 
-**20.10.1** Have a look at [common problems](https://github.com/Codaone/DEXBot/wiki/Common-problems).
+**20.10.1** Have a look at [common problems](https://github.com/graphene-blockchain/DEXBot/wiki/Common-problems).

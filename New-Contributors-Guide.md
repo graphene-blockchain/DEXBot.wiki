@@ -1,7 +1,7 @@
 ### 14.0 New Contributors Guide
 ## 14.1 Introduction
 
-**14.1.1** Hello new contributors, and welcome to DEXBot. We are a group that works on open source market making with the Bitshares DEX. Before you get started, please observe the following: 
+**14.1.1** Hello new contributors, and welcome to DEXBot. We are a group that works on open source market making with the Graphene DEX. Before you get started, please observe the following: 
 
 **14.1.2** For general information about DEXBot please join us on Telegram t.me/DEXBotbts and visit the [Website](https://dexbot.info)
 
@@ -17,20 +17,20 @@
 * **14.3.5** Quality Assurance : @bitProfessor
 
 ## 14.4 Contributor Covenant Code of Conduct
-**14.4.1** Please see https://github.com/bitshares/bitshares-ui/blob/develop/CODE_OF_CONDUCT.md
-This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, version 1.4
+**14.4.1** Please see https://github.com/graphene-blockchain/graphene-ui/blob/develop/CODE_OF_CONDUCT.md
+This Code of Conduct is adapted from Graphene-UI and the Contributor Covenant, version 1.4
 
 ## 14.5 Development Process
 
 **14.5.1** This project cycle, is from the 1st of July 2019 - 31st December 2019. The roadmap for this cycle can be viewed in the Dexbot [Workflow](https://docs.google.com/spreadsheets/d/1s6M1QYTLV_4oCswPGiHSHKsnwM6N4bDMn_mEA6aPG2Y/edit#gid=614252671) spreadsheet.
 
 ## **14.6** Request a feature
-**14.6.1** Check in [issues](https://github.com/Codaone/DEXBot/issues) if someone already has requested the feature 
+**14.6.1** Check in [issues](https://github.com/graphene-blockchain/DEXBot/issues) if someone already has requested the feature 
 **14.6.2** Create a new issue where you describe the feature
 
 
 ## 14.7 Report a bug
-**14.7.1** Check in [issues](https://github.com/Codaone/DEXBot/issues) if someone already has reported the bug 
+**14.7.1** Check in [issues](https://github.com/graphene-blockchain/DEXBot/issues) if someone already has reported the bug 
 **14.7.2** Create a new issue with a descriptive name.
 **14.7.3** Describe how to reproduce the bug. If possible, use images or GIF's.
 
@@ -41,8 +41,8 @@ This Code of Conduct is adapted from Bitshares-UI and the Contributor Covenant, 
 * **14.8.1.1** Build Releases are on an as needed basis and will be announced by the project manager. We currently estimate that builds to be released on a monthly basis. 
 * **14.8.1.2** Release Candidates sits 1-2 weeks for evaluation by the public before release
 * **14.8.1.3** Bugs are always worked before enhancements
-* **14.8.1.4** Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123-fix-gui-button``` which would refer to issue 123. see [Git workflow guide](https://github.com/Codaone/DEXBot/wiki/Git-Workflow) for specifics.
-* **14.8.1.5** We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn bitCNY
+* **14.8.1.4** Developers should work each issue according to a numbered branch corresponding to the issue ```git checkout -b 123-fix-gui-button``` which would refer to issue 123. see [Git workflow guide](https://github.com/graphene-blockchain/DEXBot/wiki/Git-Workflow) for specifics.
+* **14.8.1.5** We pay **bounties** for issues that have not been claimed. If you fix this issue according to these guidelines and your PR is accepted you will earn gpCNY
 * **14.8.1.6** If you are new, please review the issues have been tagged 'Good First Issue'. Before starting development, comment on the issue to submit a price that you would charge for the development to be completed. 
 
 **14.9** Also please talk to us DEXBot on telegram in t.me/DEXBotbts. 
@@ -53,10 +53,10 @@ _**Work on unagreed bounties won’t be paid for.**_
 Do not claim an issue if you will be unable to complete it by the date indicated on the Milestone name. 
 If an issue missed the intended milestone completion, be sure to make a comment on your progress including the reason for the delay. The issue is pushed to the next milestone. Failing to comment or complete the issue once more will result in release of the assigned issue.
 
-**14.12** Here are a list of the ongoing [projects and bug sprints](https://github.com/Codaone/DEXBot/projects/) 
+**14.12** Here are a list of the ongoing [projects and bug sprints](https://github.com/graphene-blockchain/DEXBot/projects/) 
 
 ### 14.13 Bug fix sprint 
-**14.13.1** An example can be found here (https://github.com/Codaone/DEXBot/projects/5)
+**14.13.1** An example can be found here (https://github.com/graphene-blockchain/DEXBot/projects/5)
 
 ## 14.14 Other supporting activities
 **14.14.1** Are you new to contributing to open source? here is a good guide: https://opensource.guide/
@@ -123,4 +123,4 @@ https://github.com/plotly/simple-example-chart-apps
 
 ## 14.23 Git Workflow
 
-**14.24.1** see https://github.com/Codaone/DEXBot/wiki/Git-Workflow
+**14.24.1** see https://github.com/graphene-blockchain/DEXBot/wiki/Git-Workflow

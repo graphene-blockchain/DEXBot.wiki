@@ -30,7 +30,7 @@ If you wish to use a different flavor of Linux you need to download python 3.6 d
 Installation steps for **GUI**:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 $ cd dexbot   
 $ make install-user
 ```
@@ -57,7 +57,7 @@ $ pip3 install pyyaml
 $ pip3 install uptick
 $ pip3 install tabulate
 $ sudo apt-get install git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 $ cd dexbot
 $ pip3 install -r requirements.txt
 $ pip3 install --user -e .
@@ -65,7 +65,7 @@ $ pip3 install --user -e .
 For other Ubuntu versions:
 ```
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 $ cd dexbot   
 $ pip3 install --user -e .                  (the dot included)
 ```
@@ -145,9 +145,9 @@ $ ~/.local/bin/dexbot-cli run
 
 **18.5.4** You can run the gui.py file in the /DEXBot folder. Install lubuntu for a GUI.
 
-**18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded BitShares client. [See 43 seconds onwards of this video to see how to find and copy your active private key.](https://www.youtube.com/watch?time_continue=43&v=Rk9CI2sVNbs)
+**18.5.5** Use your **active** "private key" (not your web password for Crypto-Bridge/OpenLedger/SparkDEX/GDEX etc) for the worker privkey. You can find it in the public/private key viewer by unlocking your bts account on a webwallet or downloaded Graphene client. [See 43 seconds onwards of this video to see how to find and copy your active private key.](https://www.youtube.com/watch?time_continue=43&v=Rk9CI2sVNbs)
 
-**18.5.6** See the [BitShares Active Private Key Guide here](https://github.com/Codaone/DEXBot/wiki/BitShares-Active-Private-Key-Guide) for finding your private active key in your BitShares wallet. 
+**18.5.6** See the [Graphene Active Private Key Guide here](https://github.com/graphene-blockchain/DEXBot/wiki/Graphene-Active-Private-Key-Guide) for finding your private active key in your Graphene wallet. 
 
 ## 18.6 Updating
 **18.6.1** Assuming you are on master branch (When you use git to install DEXBot the master branch is used by default. If you're purely using Linux to install DEXBot you will be on master branch without having to do anything):
@@ -185,4 +185,4 @@ $ make install-user
 **18.8.2** Repeat installation process
 
 ## 18.9 Troubleshooting
-**18.9.1** Have a look at [common problems](https://github.com/Codaone/DEXBot/wiki/Common-problems).
+**18.9.1** Have a look at [common problems](https://github.com/graphene-blockchain/DEXBot/wiki/Common-problems).

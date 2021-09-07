@@ -17,7 +17,7 @@
 $ sudo apt-get update
 $ sudo apt-get upgrade
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot  (or get latest release source)
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot  (or get latest release source)
 $ cd dexbot   
 $ nano requirements.txt
 ```
@@ -43,7 +43,7 @@ $ make install-user
 $ sudo apt-get update
 $ sudo apt-get upgrade
 $ sudo apt-get install gcc make libssl-dev python3-pip python3-dev git
-$ git clone https://github.com/Codaone/DEXBot.git dexbot
+$ git clone https://github.com/graphene-blockchain/DEXBot.git dexbot
 $ cd dexbot
 $ pip3 install --user -e . # include the dot
 # or for system-wide:

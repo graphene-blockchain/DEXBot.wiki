@@ -6,7 +6,7 @@
 **3.1.1.1** How to find active private key pictorial guide: https://imgur.com/a/eOVOlg4
 
 - [ ] **3.1.2** Did you use a separate account for each Worker
-- [ ] **3.1.3** Did you write the whole asset name with prefix (BRIDGE.LTC, OPEN.ETH, BTS, USD, STEALTH, etc)
+- [ ] **3.1.3** Did you write the whole asset name with prefix (RUDEX.BTC, GPH, USD etc)
 - [ ] **3.1.4** Did you make sure the account holds both the assets to be traded
 - [ ] **3.1.5** Did you toggle the TURN WORKER ON/OFF button to make the Worker actually work
 - [ ] **3.1.6** Is your computer clock synchronized
@@ -24,7 +24,7 @@
 > base58CheckDecode
 * **3.3.1** Try upgrading the Python cryptography package with: `pip3 install --upgrade cryptography` and running again
 * **3.3.2** If you see errors about several private keys for the same account, you need to empty the wallet from keys. First delete all workers. Then run `uptick wipewallet`. Now there should be no wallet and no keys. Start from zero. 
-For details see [here](https://github.com/Codaone/DEXBot/wiki/Config-File-Locations)
+For details see [here](https://github.com/graphene-blockchain/DEXBot/wiki/Config-File-Locations)
 
 ## **3.4** Upgrading and Installing problems
 
@@ -83,7 +83,7 @@ See what node gives you the lowest latency in the DEX, and copy it into the conf
 **3.10.1** Restart bot
 
 ## **3.11** Unknown order type
-**3.11.1** In BTS:MPA (Market Pegged Assets such as BitUSD and BitCNY) markets, if a force settlement fills your order, the bot doesn't yet recognize it and consequently disables itself because it isn't sure what happened. This will be fixed eventually but for time being just pause->play or restart the whole DEXBot-gui.
+**3.11.1** In GPH:MPA (Market Pegged Assets such as gpUSD and gpCNY) markets, if a force settlement fills your order, the bot doesn't yet recognize it and consequently disables itself because it isn't sure what happened. This will be fixed eventually but for time being just pause->play or restart the whole DEXBot-gui.
 
 ## **3.12** python version
 DEXBot is currently running on a minimum version of python3.6. If you have trouble upgrading your system to this version, please see this guide for help https://realpython.com/installing-python/

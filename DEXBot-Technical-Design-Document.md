@@ -44,15 +44,15 @@ Proposed UML structure
 For detailed view, please visit:
 https://www.lucidchart.com/documents/view/6d5d06c4-81b2-4866-82d3-88788e1e2f6b#
 
-The links on the lucidchart diagram connect to a bitbucket copy of original github code. For ease of viewing, most variables have been removed for classes that need to be refactored. Classes have been colored according to their groups, Green for the strategies, Blue for the Bitshares Price and Order Engines, Yellow for the CEX price and order engines, and Purple for storage. White Classes are either referenced classes or helper utilities.
+The links on the lucidchart diagram connect to a bitbucket copy of original github code. For ease of viewing, most variables have been removed for classes that need to be refactored. Classes have been colored according to their groups, Green for the strategies, Blue for the Graphene Price and Order Engines, Yellow for the CEX price and order engines, and Purple for storage. White Classes are either referenced classes or helper utilities.
 
 In this new structure, the StrategyBase is minimal and acts as the framework for other strategies. We should consider making StrategyBase an Abstract Class.
 
 <a href="https://ibb.co/VCyhb0q"><img src="https://i.ibb.co/bvhyYjK/strategies-refactor.png" alt="strategies-refactor" border="0"></a>
 
 Where the responsibilities are delegated to
-1. Order Engine (BTS and External)
-2. Bitshares Price Query Engine
+1. Order Engine (GPH and External)
+2. Graphene Price Query Engine
 3. External Price Query Engine (for CEX/DEX arb)
 4. Node Query Manager
 5. Async Event Logger/storage DB 
@@ -121,7 +121,7 @@ Less code: ticker query is only 4 lines long
 
 Disadvantages of pybitshares:
 Queries are slow, entire code base is synchronous. 
-Depend on Bitshares development team to fix critical bugs that can impact dexbot. Most recently the 0.30.0 upgrade prevented DEXBot from working and users had to downgrade until pybitshares was fixed.
+Depend on Graphene development team to fix critical bugs that can impact dexbot. Most recently the 0.30.0 upgrade prevented DEXBot from working and users had to downgrade until pybitshares was fixed.
 
 Websockets - Async already built in
 
@@ -136,7 +136,7 @@ New code to manage and rewrite.
 
 Below are methods that we may want to extract into separate classes. This is not a comprehensive list without errors, but acts as a guideline. 
 
-### general market ->  Bitshares Price Query Engine or External price Query Engine
+### general market ->  Graphene Price Query Engine or External price Query Engine
 ### GUI slider if not strategy logic, should be in display logic. 
 ### filtered market for into Filter data utility class
 ### order execution into  Order Engine
@@ -245,7 +245,7 @@ line_profiler
 Pympler
 memory_profiler
 
-The Websocket vs Bitshares Source, along with benchmark data can be viewed on github at: https://github.com/thehapax/pricefeed-benchmarks
+The Websocket vs Graphene Source, along with benchmark data can be viewed on github at: https://github.com/thehapax/pricefeed-benchmarks
 
 For a very small price query, the code ousing pybitshares will see overhead from additional calls that can slow down a new connection. For connections that are already open the query time to the same node are about even at 0.2 seconds per query on average. 
 
@@ -257,7 +257,7 @@ Time Summary for single price query, connection to same node:
 
 Websocket Async : 1.03 seconds
 Websockets Async:  1.33 seconds
-Bitshares: 1.87 seconds
+Graphene: 1.87 seconds
 
 
 
@@ -275,10 +275,10 @@ Appendix C. Code complexity analysis
 
 Appendix C. How to setup Snakeviz for DEXBot profiling on linux/osx
 
-Build DEXBot with the uml branch from Codaone:
+Build DEXBot with the uml branch from graphene-blockchain:
 
     $ git checkout -b uml
-    $ git branch --set-upstream-to=codaone/uml
+    $ git branch --set-upstream-to=graphene-blockchain/uml
     $ make clean;make install-user
 
 Install snakeviz

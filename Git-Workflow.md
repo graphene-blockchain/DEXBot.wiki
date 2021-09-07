@@ -13,7 +13,7 @@
 ## **9.3.1** Create a personal Github repository
 **9.3.1.1** Create a personal GitHub repo
 
-**9.3.1.2** Clone DEXBot to your personal repository by going to https://github.com/Codaone/DEXBot and pressing _"Fork"_. Not _"Clone or download"_, but _"Fork"_.
+**9.3.1.2** Clone DEXBot to your personal repository by going to https://github.com/graphene-blockchain/DEXBot and pressing _"Fork"_. Not _"Clone or download"_, but _"Fork"_.
 
 **9.4** Now that you have a public repository, you must pair it with a local copy on your computer:
 
@@ -42,24 +42,24 @@ ssh-keygen
 **9.6.2** Now you have a Github repository with DEXBot and a local repository with the same DEXBot. Go into the directory with `cd dexbot`. Your computer now refers to the Github repository as "_origin_". Now you can import versions from other repositories too, so you can pull improvements directly from them:
 
 ## **9.7** Add references to interesting upstream repositories
-**9.7.1** I will use Codaone and Bitfag as examples, but you can use whatever and as many as you like.
+**9.7.1** I will use graphene-blockchain and Bitfag as examples, but you can use whatever and as many as you like.
 ```
-git remote add codaone git@github.com:Codaone/DEXBot.git
+git remote add graphene-blockchain git@github.com:graphene-blockchain/DEXBot.git
 git remote add bitfag git@github.com:bitfag/DEXBot.git
 git remote add <some other> <git@some other public repo.git>
 ```
-**9.7.2** Now you can refer to those repositories as "codaone" or "bitfag", and your personal one as "origin". Fetch a local copy of each of these with `git fetch codaone` or `git fetch bitfag` etc.
+**9.7.2** Now you can refer to those repositories as "graphene-blockchain" or "bitfag", and your personal one as "origin". Fetch a local copy of each of these with `git fetch graphene-blockchain` or `git fetch bitfag` etc.
 
 # **9.8** Workflow
 ## **9.8.1** Pull current state from others
-**9.8.1.1** `git fetch codaone` will get you a local copy of all branches of codaone/dexbot. You can do the same with `bitfag` and whatever else remote repositories you added. This will not make any changes to your current branch (any files in your file structure). Now you will be able to checkout(view) any branch of any of the configured repositories or compare/merge them to your current branch.
+**9.8.1.1** `git fetch graphene-blockchain` will get you a local copy of all branches of graphene-blockchain/DEXBot. You can do the same with `bitfag` and whatever else remote repositories you added. This will not make any changes to your current branch (any files in your file structure). Now you will be able to checkout(view) any branch of any of the configured repositories or compare/merge them to your current branch.
 
-**9.8.2** To checkout a branch means to observe or work on the versions of files in that branch. The files and directories will represent that branch, and no stuff from other branches will be visible to you. Checkout a branch with: `git checkout codaone/whatever_branch` or `git checkout some_local_branch`. Remote branches need to be prepended with the remote repository name, but the local branches need none.
+**9.8.2** To checkout a branch means to observe or work on the versions of files in that branch. The files and directories will represent that branch, and no stuff from other branches will be visible to you. Checkout a branch with: `git checkout graphene-blockchain/whatever_branch` or `git checkout some_local_branch`. Remote branches need to be prepended with the remote repository name, but the local branches need none.
 
 **9.8.3** I recommend not to checkout "remote" branches for other than testing them as such. You can `make install` them to try. Any time you do this, dexbot-gui/cli will be replaced by the new one.
 
 ## **9.9** Create a local branch for your own work
-**9.9.1** I recommend doing all work in a local branch specific to what you intend to accomplish. Choose what branch you want to start working from. The safest starting point is currently codaone:master, so `git checkout codaone/master` and then make a branch with `git branch my_specific_intention`. Then checkout your new branch. There's a shorthand for this, but it's better to learn what's going on.
+**9.9.1** I recommend doing all work in a local branch specific to what you intend to accomplish. Choose what branch you want to start working from. The safest starting point is currently graphene-blockchain:master, so `git checkout graphene-blockchain/master` and then make a branch with `git branch my_specific_intention`. Then checkout your new branch. There's a shorthand for this, but it's better to learn what's going on.
 
 ## **9.10** Save a snapshot of the current state or your work
 **9.10.1** Whatever files you have worked on, and which you want to save, need to be added to version control: `git add <filename.suffix>` for each of them. Now git is tracking them.
@@ -71,18 +71,18 @@ git remote add <some other> <git@some other public repo.git>
 
 # **9.12** Getting up to date and making a new contribution
 
-**9.12.1** Assuming you are a new contributor that has forked codaone master and added remote: 
+**9.12.1** Assuming you are a new contributor that has forked graphene-blockchain master and added remote: 
 ```
 $ git remote -v
-codaone    git@github.com:Codaone/DEXBot.git (fetch)
-codaone    git@github.com:Codaone/DEXBot.git (push)
+graphene-blockchain    git@github.com:graphene-blockchain/DEXBot.git (fetch)
+graphene-blockchain    git@github.com:graphene-blockchain/DEXBot.git (push)
 origin    https://github.com/NewDeveloper/DEXBot.git (fetch)
 origin    https://github.com/NewDeveloper/DEXBot.git (push) 
 ```
 
-**9.12.2** To get latest development branch from codaone, do:
+**9.12.2** To get latest development branch from graphene-blockchain, do:
 ```
-$ git checkout -b devel --track codaone/devel
+$ git checkout -b devel --track graphene-blockchain/devel
 ```
 
 **9.12.3** Then, make feature edits on your own branch locally, example Issue #500 called user experience bugs:
@@ -95,13 +95,13 @@ $ git push --set-upstream origin 500-user-experience-bugs
 
 **9.12.4** If changes appear on devel branch before they are able to make a pull request, in order to merge upstream changes :
 ```
-$ git fetch codaone devel
-$ git merge codaone/devel
+$ git fetch graphene-blockchain devel
+$ git merge graphene-blockchain/devel
 ```
 
 **9.12.5** To make a pull request: 
 
-**9.12.5.1** Go to web and click on pull from origin/500-user-experience-bugs to Codaone/devel branch
+**9.12.5.1** Go to web and click on pull from origin/500-user-experience-bugs to graphene-blockchain/devel branch
 
 **9.12.5.2** In general, Pull = (fetch+merge)
 

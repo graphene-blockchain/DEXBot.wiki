@@ -1,8 +1,8 @@
-# 27.0 How To Vote On BitShares and Support DEXBot
+# 27.0 How To Vote On Graphene and Support DEXBot
 
-**27.0.1** DEXBot is funded by the BitShares blockchain via a "Worker Proposal" (WP). Holders of bts vote for projects that they want to fund. To get funding, a Worker Proposal must receive more votes than the "Refund400k" Worker Proposal. Refund400k tells the blockchain not to fund any WP's with fewer votes and send any leftover funding back to the Reserve Pool.
+**27.0.1** DEXBot is funded by the Graphene blockchain via a "Worker Proposal" (WP). Holders of bts vote for projects that they want to fund. To get funding, a Worker Proposal must receive more votes than the "Refund400k" Worker Proposal. Refund400k tells the blockchain not to fund any WP's with fewer votes and send any leftover funding back to the Reserve Pool.
 
-**27.1** **Step 1** Navigate to your BitShares wallet:
+**27.1** **Step 1** Navigate to your Graphene wallet:
 
 <a href="https://ibb.co/zFH9k1G"><img src="https://i.ibb.co/LrhjGMn/Navitage-to-Bit-Shares-Wallet.png" alt="Navitage-to-Bit-Shares-Wallet" border="0"></a>
 
@@ -18,7 +18,7 @@
 
 <a href="https://ibb.co/rMx69t3"><img src="https://i.ibb.co/92bTPvh/click-on-the-proposed-tab.png" alt="click-on-the-proposed-tab" border="0"></a>
 
-**27.5** **Step 5** Find the "DEXBot WP3 - Liquidity for the DEX" Worker Proposal in the list and tick "approve":
+**27.5** **Step 5** Find the "DEXBot - Liquidity for the DEX" Worker Proposal in the list and tick "approve":
 
 <a href="https://ibb.co/s6PG8bN"><img src="https://i.ibb.co/LJPWVYc/find-DEXBot-WP3-and-tick-approve.png" alt="find-DEXBot-WP3-and-tick-approve" border="0"></a>
 

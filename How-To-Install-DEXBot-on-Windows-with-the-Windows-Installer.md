@@ -1,6 +1,6 @@
 # 25.0 How to Install DEXBot with the Windows Installer
 
-**25.1** **Step 1** - Navigate to the Main DEXBot Github Page, https://github.com/Codaone/DEXBot:
+**25.1** **Step 1** - Navigate to the Main DEXBot Github Page, https://github.com/graphene-blockchain/DEXBot:
 
 (<a href="https://ibb.co/31d6nzp"><img src="https://i.ibb.co/y0PvrS6/Navigate-to-dexbot-github.png" alt="Navigate-to-dexbot-github" border="0"></a>)
 
@@ -49,4 +49,4 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/tKHTQ9t/Click-desktop-shortcut.png" alt="Click-desktop-shortcut" border="0"></a>
 
-**25.13** You will then need to launch DEXBot and create an Uptick Wallet. See [this pictorial guide here.](https://github.com/Codaone/DEXBot/wiki/Uptick-Wallet-Guide)
+**25.13** You will then need to launch DEXBot and create an Uptick Wallet. See [this pictorial guide here.](https://github.com/graphene-blockchain/DEXBot/wiki/Uptick-Wallet-Guide)

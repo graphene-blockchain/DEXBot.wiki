@@ -1,8 +1,8 @@
 # 26.0 Uptick Wallet Guide
 
-**26.1** Uptick is what DEXBot uses to encrypt/decrypt the users BitShares Active Private Keys to enable DEXBot to make trades on the BitShares DEX on the users behalf. See the [BitShares Active Key Guide here.](https://github.com/Codaone/DEXBot/wiki/BitShares-Active-Private-Key-Guide) 
+**26.1** Uptick is what DEXBot uses to encrypt/decrypt the users Graphene Active Private Keys to enable DEXBot to make trades on the Graphene DEX on the users behalf. See the [Graphene Active Key Guide here.](https://github.com/graphene-blockchain/DEXBot/wiki/Graphene-Active-Private-Key-Guide) 
 
-https://github.com/bitshares/uptick
+https://github.com/graphene-blockchain/uptick
 
 
 **26.2** The first time you launch DEXBot you will be asked to create an Uptick Wallet encryption password, which will be used to unlock DEXBot every time you close and re-launch DEXBot.
@@ -19,7 +19,7 @@ https://github.com/bitshares/uptick
 
 <a href="https://ibb.co/BKt5xMZ"><img src="https://i.ibb.co/Lh8XW7t/DEXBot-logged-in-dashboard.png" alt="DEXBot-logged-in-dashboard" border="0"></a>
 
-## **26.3** How to delete the Uptick Wallet file and start again if you can't remember your password. You'll need to re-add your BitShares Active Private Keys again. [BitShares Active Key Guide here](https://github.com/Codaone/DEXBot/wiki/BitShares-Active-Private-Key-Guide):
+## **26.3** How to delete the Uptick Wallet file and start again if you can't remember your password. You'll need to re-add your Graphene Active Private Keys again. [Graphene Active Key Guide here](https://github.com/graphene-blockchain/DEXBot/wiki/Graphene-Active-Private-Key-Guide):
 
 **26.3.1** On Windows, Press the "Windows Key" or "Search" in the bottom left corner; and type "run". Then double-click the "Run" Windows application: 
 
@@ -37,7 +37,7 @@ https://github.com/bitshares/uptick
 
 <a href="https://ibb.co/ZT0xhJG"><img src="https://i.ibb.co/9Y7Wqvc/click-appdata-then-local.png" alt="click-appdata-then-local" border="0"></a>
 
-**26.3.5** Click into the "Fabian Schuh" Folder (Fabian Schuh is BitShares Dev "xeroc". He developed the Uptick functionality for BitShares):
+**26.3.5** Click into the "Fabian Schuh" Folder (Fabian Schuh is Graphene Dev "xeroc". He developed the Uptick functionality for BitShares):
 
 <a href="https://ibb.co/LZXBNSC"><img src="https://i.ibb.co/CH34PBn/click-into-the-fabian-schuh-folder.png" alt="click-into-the-fabian-schuh-folder" border="0"></a>
 
