@@ -10,11 +10,8 @@ How to install DEXBot for MacOS: https://github.com/graphene-blockchain/DEXBot/w
 
 **1.03** What is DEXBot? DEXBot is an open source Market Making Bot that places trades on the Graphene Decentralised Exchange (DEX).
 
-<a href="https://ibb.co/y08KSs5"><img src="https://i.ibb.co/0qf1tJZ/dexbot-demo-mod-worker.png" alt="dexbot-demo-mod-worker" border="0"></a>
+<a href="https://i.imgur.com/cFo8jxV.png"><img src="https://i.imgur.com/cFo8jxV.png" alt="dexbot-demo-mod-worker" border="0"></a>
 
-<a href="https://ibb.co/bgKt96W"><img src="https://i.ibb.co/rGw9rQ7/bitshares-bts-cny-ui.png" alt="bitshares-bts-cny-ui" border="0"></a>
-
-<a href="https://ibb.co/2srJqpx"><img src="https://i.ibb.co/VQG6VkR/DEXBot-example.png" alt="DEXBot-example" border="0"></a>
 
 **1.1** DEXBot is a _Market Making Bot_ funded by a Graphene Worker Proposal. The purpose of the bot is to allow anyone to easily provide liquidity in any market on the Graphene Decentralized Exchange, the DEX. The software will be iteratively improved as easy to use as possible. There will be conservative and sane defaults for anyone to easily get started. Rather than simply holding, users can put their assets to work - adding value to the DEX - and hopefully doing so profitably. Of course no profit can be promised.
 
@@ -29,12 +26,12 @@ How to install DEXBot for MacOS: https://github.com/graphene-blockchain/DEXBot/w
 
 **1.5.1** * **[Relative Orders](https://github.com/graphene-blockchain/DEXBot/wiki/The-Relative-Orders-strategy)**, which places a buy order below, and sell order above the supposed centre price. It is suitable for established and active markets with enough participants. EXtreme caution is advised in inactive and low-participance markets; the Relative Orders feature is very likely to make losses in these conditions.
 
-<a href="https://ibb.co/hX3q4yK"><img src="https://i.ibb.co/KNT1fX9/Relative-Orders.png" alt="Relative-Orders" border="0"></a>
+<a href="https://i.imgur.com/L0FGTFC.png"><img src="https://i.imgur.com/L0FGTFC.png" alt="Relative-Orders" border="0"></a>
 
 **1.5.2** **[Staggered Orders](https://github.com/graphene-blockchain/DEXBot/wiki/The-Staggered-Orders-strategy)**, which is for all markets, and especially suitable for bootstrapping markets. It makes profit from volatility, and will make you lose all your money if you use it on a worthless asset. Staggered Orders should be for long-term-use on markets that the user determines to have long term value.
 
-<a href="https://ibb.co/RPRwtXL"><img src="https://i.ibb.co/k0NCzLY/Staggered-Orders.png" alt="Staggered-Orders" border="0"></a>
+<a href="https://i.imgur.com/g2ypyFk.png"><img src="https://i.imgur.com/g2ypyFk.png" alt="Staggered-Orders" border="0"></a>
 
 **1.5.3** **[King of The Hill](https://github.com/graphene-blockchain/DEXBot/wiki/The-King-Of-The-Hill-Strategy)**. KOTH is for all markets, and simply places orders such that they are always the first in the orderbook queue. KOTH is for users who want to buy or sell an asset fairly quickly but don't want to pay the extra cost of the spread.
 
-<a href="https://ibb.co/8rMtG8T"><img src="https://i.ibb.co/v31Rfzg/King-of-The-Hill.png" alt="King-of-The-Hill" border="0"></a>
+<a href="https://i.imgur.com/aQgeOp3.png"><img src="https://i.imgur.com/aQgeOp3.png" alt="King-of-The-Hill" border="0"></a>
