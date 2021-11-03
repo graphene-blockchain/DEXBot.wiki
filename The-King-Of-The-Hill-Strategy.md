@@ -1,6 +1,6 @@
 # 24.0 The King Of The Hill Strategy,  "KOTH"
 
-<a href="https://ibb.co/8rMtG8T"><img src="https://i.ibb.co/v31Rfzg/King-of-The-Hill.png" alt="King-of-The-Hill" border="0"></a>
+<a href="https://i.imgur.com/cWoMJAo.png"><img src="https://i.imgur.com/cWoMJAo.png" alt="King-of-The-Hill" border="0"></a>
 
 **24.1** This strategy tries to be "King of the Hill" and always have the highest bid and/or the lowest ask. KOTH can be used with buy orders only, sell orders only or with both buy+sell orders according to user configuration.
 

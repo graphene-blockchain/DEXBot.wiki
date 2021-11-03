@@ -4,10 +4,10 @@
 
 ### **4.2** Windows: DEXBot file locations
 
-- **4.2.1 DEXBot config:** `C:\Users\<user>\AppData\Local\graphene-blockchain Oy\dexbot\config.yml`
-- **4.2.2 DEXBot log:** `C:\Users\<user>\AppData\Local\graphene-blockchain Oy\dexbot\dexbot.log`
-- **4.2.3 DEXBot storage:** `C:\Users\<user>\AppData\Local\graphene-blockchain Oy\dexbot\dexbot.sqlite`
-- **4.2.4 Orders history:** `C:\Users\<user>\AppData\Local\graphene-blockchain Oy\dexbot\history.csv`
+- **4.2.1 DEXBot config:** `C:\Users\<user>\AppData\Local\Graphene Oy\dexbot\config.yml`
+- **4.2.2 DEXBot log:** `C:\Users\<user>\AppData\Local\Graphene Oy\dexbot\dexbot.log`
+- **4.2.3 DEXBot storage:** `C:\Users\<user>\AppData\Local\Graphene Oy\dexbot\dexbot.sqlite`
+- **4.2.4 Orders history:** `C:\Users\<user>\AppData\Local\Graphene Oy\dexbot\history.csv`
 
 #### 4.2.5 Uptick
 - **4.2.5.1 Wallet:** `C:\Users\<user>\AppData\Local\Fabian Schuh\bitshares\bitshares.sqlite`

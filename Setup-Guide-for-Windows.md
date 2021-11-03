@@ -1,6 +1,6 @@
 # 20.0 Setup Guide for Windows
 
-**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/graphene-blockchain/DEXBot/releases/tag/0.24.2
+**20.1** DEXBot for Windows now has an Install Wizard. See the .exe file here: https://github.com/graphene-blockchain/DEXBot/releases/tag/1.0.0
 
 **20.2** Alternatively; you can either download a [package](https://github.com/graphene-blockchain/DEXBot/releases) or install from the command-line. 
 **20.2.1** If you want updates more often and quickly, take the command-line route. If you just want it as easily as possible download the package, which is recommended for the Windows users.
