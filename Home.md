@@ -1,5 +1,9 @@
 # **1.01** Welcome to the DEXBot wiki!
 
+🤖 [DEXBot] Маркет-мейкинг: инструкция по использованию DEXBot https://golos.id/ru--blokcheijn/@gph-ai/dexbot-market-meiking-instrukciya-po-ispolzovaniyu-dexbot
+
+🤖 DEXbot на VPS в докере для бабушек https://golos.id/ru--treijding/@alex-pu/dexbot-na-vps-v-dokere-dlya-babushek
+
 How to install DEXBot for Linux: https://github.com/graphene-blockchain/DEXBot/wiki/Setup-Guide-for-Ubuntu-Linux
 
 How to install DEXBot for Windows: https://github.com/graphene-blockchain/DEXBot/wiki/Setup-Guide-for-Windows
